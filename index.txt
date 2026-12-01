@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav>
+            <h2 class="logo">My<span>Portfolio.</span></h2>
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hello, I'm <span>Nakul Agarwal</span></h1>
+            <h2>Computer Science Student & Web Developer</h2>
+
+            <p>
+                Passionate about technology, programming and
+                creating innovative digital experiences.
+            </p>
+
+            <a href="#projects" class="btn">View My Projects</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-card">
+            <p>
+                I am a Computer Science student with a strong
+                interest in web development, software engineering
+                and problem-solving. I enjoy learning new
+                technologies and developing useful applications.
+            </p>
+
+            <div id="more-info" hidden>
+                <p>
+                    My goal is to become a skilled software
+                    developer and contribute to innovative
+                    technological solutions. In my free time,
+                    I enjoy coding, exploring new technologies
+                    and working on personal projects.
+                </p>
+            </div>
+
+            <button id="toggle-btn" class="btn"
+                    onclick="toggleInfo()"
+                    aria-expanded="false"
+                    aria-controls="more-info">
+                Read More
+            </button>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+                <span class="year">Currently Pursuing</span>
+                <h3>Bachelor of Technology</h3>
+                <p>Computer Science and Engineering</p>
+                <p>KIET</p>
+            </div>
+
+            <div class="education-card">
+                <span class="year">Completed</span>
+                <h3>Senior Secondary Education</h3>
+                <p>Class XII - Science Stream</p>
+                <p>STEMS</p>
+            </div>
+
+            <div class="education-card">
+                <span class="year">Completed</span>
+                <h3>Secondary Education</h3>
+                <p>Class X</p>
+                <p>STEMS</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <div class="progress">
+                    <div style="width: 90%"></div>
+                </div>
+                <p>90%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <div class="progress">
+                    <div style="width: 85%"></div>
+                </div>
+                <p>85%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <div class="progress">
+                    <div style="width: 80%"></div>
+                </div>
+                <p>80%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <div class="progress">
+                    <div style="width: 75%"></div>
+                </div>
+                <p>75%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C++</h3>
+                <div class="progress">
+                    <div style="width: 85%"></div>
+                </div>
+                <p>85%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>SQL</h3>
+                <div class="progress">
+                    <div style="width: 70%"></div>
+                </div>
+                <p>70%</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">01</div>
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    A responsive website showcasing my
+                    education, skills and personal projects.
+                </p>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">02</div>
+                <h3>To-Do List Application</h3>
+                <p>
+                    An interactive application that allows
+                    users to add, complete and delete tasks.
+                </p>
+                <span class="tag">HTML</span>
+                <span class="tag">JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">03</div>
+                <h3>Student Management System</h3>
+                <p>
+                    A system designed to manage student
+                    records and academic information.
+                </p>
+                <span class="tag">Python</span>
+                <span class="tag">SQL</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form id="contact-form" novalidate>
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5"
+                      placeholder="Write your message"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Submit Message
+            </button>
+
+            <p id="form-status" role="status"></p>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Your Name. All Rights Reserved.</p>
+        <p>Designed using HTML, CSS and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
